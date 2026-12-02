@@ -1,0 +1,32 @@
+{
+  "name": "hem-turn-lab",
+  "version": "0.5.2",
+  "description": "Hem turn layout",
+  "main": "index.js",
+  "bin": "geojson-rewind",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "tape test/rewind.js"
+  },
+  "files": [
+    "index.js",
+    "geojson-rewind"
+  ],
+  "keywords": [
+    "geojson",
+    "winding",
+    "order",
+    "rendering",
+    "coordinates"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "get-stream": "^6.0.1",
+    "minimist": "^1.2.7"
+  },
+  "devDependencies": {
+    "tape": "^5.5.3"
+  }
+}
